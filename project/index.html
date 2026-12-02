@@ -12,11 +12,22 @@
         }
         h1 {
             font-family: "Oranienbaum", serif;
-            color: #EF476F
+            color: #EF476F;
         }
         h2 {
             font-family: "Oranienbaum", serif;
             color: #06D6A0
+        }
+        div#gallery {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 4px;
+        }
+        figure {
+            padding: 6px;
+            border: 8px solid #06D6A0;
+            border-radius: 25px;
+            background-color: #e5f1ff;
         }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,6 +40,7 @@
 
     </header>
     <main>
+    <div id="gallery">
         <figure>
             <a href="images/apple_ibook.webp">
                 <img src="images/apple_ibook.webp" alt="Apple iBook" width="300">
@@ -137,6 +149,7 @@
                 <br> Imaged sourced from <cite><a href="https://aesthetics.fandom.com/wiki/Clear_Tech?file=Clear_Tech_%2845%29.png">The Asthetics Wiki</a></cite>
             </figcaption>
         </figure>
+    </div>
     </main>
     <footer>
         <hr><p>Web page created by Elliot C. 2026.</p>
