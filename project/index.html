@@ -14,6 +14,10 @@
             font-family: "Oranienbaum", serif;
             color: #09597B;
         }
+        @keyframes BgAnimation {
+            from {background-color: #acd3ff;}
+            to {background-color: #ecf3fb;}
+        }
         div#gallery {
             display: flex;
             flex-wrap: wrap;
@@ -21,12 +25,13 @@
         }
         figure {
             padding: 6px;
-            margin: auto;
-            margin-left: 50px;
-            margin-bottom: 50px;
+            margin: 30px;
             border: 8px solid #aaf6db;
             border-radius: 25px;
             background-color: #ecf3fb;
+            animation-name: BgAnimation;
+            animation-duration: 1s;
+            box-shadow: 10px 5px 5px #99bdb0;
         }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com">
